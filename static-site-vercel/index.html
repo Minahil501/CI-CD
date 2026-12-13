@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Static Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Static Site</h1>
+    <p>Deployed automatically to Vercel with GitHub Actions</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About</h2>
+      <p>This page is deployed by a CI/CD pipeline. Every push to the <code>main</code> branch
+         builds and publishes the latest version to the live site.</p>
+    </section>
+
+    <section class="card">
+      <h2>Try it</h2>
+      <button id="time-btn" type="button">Show current time</button>
+      <p id="time-output"></p>
+    </section>
+
+    <section class="card">
+      <h2>Pipeline</h2>
+      <ol>
+        <li>Push code to GitHub</li>
+        <li>GitHub Actions deploys to Vercel</li>
+        <li>JMeter runs a load test on the live site</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Edit <code>index.html</code>, push to <code>main</code>, and this page updates.</p>
+    <p>&copy; <span id="year"></span> My Static Site</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
