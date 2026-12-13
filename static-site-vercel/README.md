@@ -12,14 +12,18 @@ tests/load-test.jmx                JMeter load test plan
 ```
 
 ## One-time setup
-1. Install the Vercel CLI: `npm install -g vercel`
-2. Run `vercel login`, then `vercel link` inside this folder.
+1. Make sure Node.js/npm are installed and there is enough free disk space.
+2. Run `npx vercel@latest login`, then `npx vercel@latest link` inside this folder.
 3. Open `.vercel/project.json` and copy `orgId` and `projectId`.
 4. Create a token in Vercel: Account Settings -> Tokens.
 5. In GitHub: Settings -> Secrets and variables -> Actions
    - Secrets: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`
    - Variable: `SITE_HOST` (your Vercel domain without `https://`, e.g. `my-site.vercel.app`)
 6. Push to `main`. Check the Actions tab.
+
+If npm reports `ENOSPC`, free disk space on the drive used by npm (often `C:`)
+and retry. The `vercel` command is unavailable when its installation fails;
+using `npx` avoids a global install but still needs space to download/cache the CLI.
 
 ## Daily use
 Edit the site, then:
